@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "win-agent-mcp"
+version = "0.1.0"
+description = "Windows desktop control MCP server with a virtual cursor overlay, mouse-free UI Automation clicking, and pixel/state verification."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "mert138" }]
+keywords = ["mcp", "windows", "desktop-automation", "ui-automation", "computer-use", "ai-agent"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "comtypes>=1.4.0",
+    "mcp>=2.4.0",
+    "pillow>=10.0.0",
+    "pyautogui>=0.9.54",
+    "pywin32>=306",
+    "pywinauto>=0.6.9",
+]
+
+[project.urls]
+Homepage = "https://github.com/mert138/win-agent-mcp"
+Repository = "https://github.com/mert138/win-agent-mcp"
+Issues = "https://github.com/mert138/win-agent-mcp/issues"
+
+[project.scripts]
+win-agent-mcp = "win_agent_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/win_agent_mcp"]
