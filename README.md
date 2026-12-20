@@ -1,4 +1,7 @@
 <img width="1000" height="420" alt="image_cead0f71" src="https://github.com/user-attachments/assets/7f565c0b-4067-472c-ae68-11f258274412" />
+[![PyPI version](https://shields.io)](https://pypi.org)
+[![Python 3.11+](https://shields.io)](https://python.org)
+[![License: MIT](https://shields.io)](https://opensource.org)
 # win-agent-mcp
 
 Windows 11 desktop control **MCP (Model Context Protocol)** server built with `mcp` v2 (`MCPServer`).
