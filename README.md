@@ -18,34 +18,44 @@ Unlike blind coordinate-click MCP servers, `win-agent-mcp` combines three things
 
 ## Install
 
-### Option 1: From PyPI (recommended once published)
+### Option 1: From PyPI (Recommended)
 
-```powershell
+Run directly with `uvx` (no manual cloning required):
+
+```bash
 claude mcp add win-agent -- uvx win-agent-mcp
 ```
 
-Or with `pip`:
+Or install globally with `pip`:
 
-```powershell
+```bash
 pip install win-agent-mcp
 claude mcp add win-agent -- win-agent-mcp
 ```
 
-### Option 2: Directly from GitHub (works immediately)
+### Option 2: Claude Desktop / Cursor (`mcp_config.json`)
 
-```powershell
-claude mcp add win-agent -- uvx --from git+https://github.com/mert138/win-agent-mcp win-agent-mcp
+Add this to your MCP client configuration file:
+
+```json
+{
+  "mcpServers": {
+    "win-agent": {
+      "command": "uvx",
+      "args": ["win-agent-mcp"]
+    }
+  }
+}
 ```
 
-### Option 3: Local clone (development)
+### Option 3: Local clone (Development)
 
-```powershell
-git clone https://github.com/mert138/win-agent-mcp.git
+```bash
+git clone https://github.com
 cd win-agent-mcp
 uv sync
-claude mcp add win-agent -- uv --directory "$PWD" run win-agent-mcp
+claude mcp add win-agent -- uv --directory "\$PWD" run win-agent-mcp
 ```
-
 ---
 
 ## Tools
