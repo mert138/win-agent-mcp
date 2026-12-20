@@ -1,3 +1,4 @@
+<img width="1000" height="420" alt="image_cead0f71" src="https://github.com/user-attachments/assets/7f565c0b-4067-472c-ae68-11f258274412" />
 # win-agent-mcp
 
 Windows 11 desktop control **MCP (Model Context Protocol)** server built with `mcp` v2 (`MCPServer`).
